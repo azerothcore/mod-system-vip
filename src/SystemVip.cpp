@@ -3,6 +3,7 @@
 #include "BattlefieldMgr.h"
 #include "DBCStores.h"
 #include "MapMgr.h"
+#include "ObjectMgr.h"
 #include "Util.h"
 #include "World.h"
 
