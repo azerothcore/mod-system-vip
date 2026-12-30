@@ -4,6 +4,7 @@
 #include "DBCStores.h"
 #include "MapMgr.h"
 #include "ObjectMgr.h"
+#include "PlayerMovementMgr.h"
 #include "Util.h"
 #include "World.h"
 
@@ -394,7 +395,7 @@ void SystemVip::teleportPlayer(Player* player, uint32 id) {
             return;
         }
 
-        player->TeleportTo(teleport.mapId, teleport.coord_x, teleport.coord_y, teleport.coord_z, teleport.orientation);
+        player->GetMovementMgr().TeleportTo(teleport.mapId, teleport.coord_x, teleport.coord_y, teleport.coord_z, teleport.orientation);
         return;
     }
 }
