@@ -3,6 +3,7 @@
  */
 
 #include "SystemVip.h"
+#include "PlayerMovementMgr.h"
 #include "TemporarySummon.h"
 #include "WorldSessionMgr.h"
 
@@ -290,7 +291,7 @@ public:
                 }
                 else
                 {
-                    player->TeleportTo(sV->vipZoneMapId, sV->vipZonePosX, sV->vipZonePosY, sV->vipZonePosZ, sV->vipZoneO);
+                    player->GetMovementMgr().TeleportTo(sV->vipZoneMapId, sV->vipZonePosX, sV->vipZonePosY, sV->vipZonePosZ, sV->vipZoneO);
                     CloseGossipMenuFor(player);
                 }
                 break;
