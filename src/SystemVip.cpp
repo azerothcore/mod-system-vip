@@ -1,4 +1,5 @@
 #include "SystemVip.h"
+#include "AccountMgr.h"
 #include "AreaDefines.h"
 #include "BattlefieldMgr.h"
 #include "DBCStores.h"
